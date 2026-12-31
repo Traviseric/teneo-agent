@@ -1,5 +1,10 @@
 # Teneo Agent
 
+> **Archived (2026) — Superseded by native agent harnesses.**
+> Built in June 2026 to run parallel Claude Code workers overnight via `TASKS.md` relays and Ralph loops. Modern harnesses (Claude Code, Codex persistent mode, native subagents) have since absorbed this orchestration layer natively.
+>
+> **What still beats frontier models lives in [Traviseric/best-practices](https://github.com/Traviseric/best-practices)** — blind-stranger verification (`common-sense`, `last-mile`), fail-open git guards, A/B skill benchmarks, and the [living retirement log](https://github.com/Traviseric/best-practices/blob/main/LOG.md).
+
 Run Claude agents overnight to build your projects autonomously.
 
 Built by [Travis Eric](https://traviseric.com) as part of the Teneo ecosystem. Enhanced with insights from the AI-first development community including [Geoffrey Huntley](https://www.yourfirstagent.com/) and [Steve Yegge](https://github.com/steveyegge/beads).
